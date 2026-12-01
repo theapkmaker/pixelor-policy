@@ -3,108 +3,205 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PIXELOR AI — Privacy Policy</title>
+    <title>Privacy Policy - PIXELOR AI</title>
     <style>
         :root {
-            --bg: #0F172A;
-            --surface: #1E293B;
-            --text: #F8FAFC;
-            --muted: #94A3B8;
-            --accent: #4ADE80;
-            --badge: #FDE047;
-            --border: #334155;
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent: #4ade80;
+            --accent-alt: #fde047;
+            --border-color: #334155;
+            --link-color: #38bdf8;
         }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.75;
             margin: 0;
-            padding: 40px 20px;
+            padding: 30px 15px;
         }
         .container {
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
-            background-color: var(--surface);
+            background-color: var(--card-bg);
+            border: 2px solid var(--border-color);
+            border-radius: 14px;
             padding: 40px;
-            border-radius: 16px;
-            border: 2px solid var(--border);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
         }
-        h1, h2, h3 { color: var(--accent); font-family: monospace; }
-        h1 { margin-top: 0; font-size: 28px; }
-        h2 { font-size: 20px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 32px; }
+        h1 {
+            color: var(--accent);
+            font-size: 28px;
+            margin-top: 0;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 12px;
+            font-family: monospace;
+        }
+        h2 {
+            color: var(--accent-alt);
+            font-size: 19px;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            font-family: monospace;
+        }
+        h3 {
+            color: var(--text-main);
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        p, li {
+            color: #e2e8f0;
+            font-size: 14.5px;
+        }
+        ul { padding-left: 24px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        code {
+            background-color: #020617;
+            color: #fbbf24;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 13.5px;
+        }
         .badge {
-            background-color: var(--badge);
-            color: #111;
+            display: inline-block;
+            background-color: var(--accent);
+            color: #020617;
             font-weight: 800;
             font-family: monospace;
             padding: 4px 10px;
             border-radius: 6px;
-            display: inline-block;
+            font-size: 12px;
             margin-bottom: 16px;
-            font-size: 13px;
+            text-transform: uppercase;
         }
-        p, li { color: var(--text); font-size: 15px; }
-        ul { padding-left: 20px; }
-        code {
-            background: #020617;
-            padding: 2px 6px;
-            border-radius: 4px;
-            color: #FBBF24;
-            font-family: monospace;
+        .contact-box {
+            background-color: #020617;
+            border: 1px solid var(--accent);
+            border-radius: 8px;
+            padding: 18px 24px;
+            margin-top: 25px;
         }
+        a { color: var(--link-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
         .footer {
             margin-top: 40px;
             padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 13px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 12.5px;
+            text-align: center;
             font-family: monospace;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <span class="badge">100% ON-DEVICE &bull; ZERO CLOUD</span>
-        <h1>PIXELOR AI // PRIVACY POLICY</h1>
-        <p><strong>Effective Date:</strong> December 1, 2026</p>
-        <p><strong>Application:</strong> PIXELOR AI (Package: <code>com.pixelor.ai</code>)</p>
+        <span class="badge">Official Compliance Policy</span>
+        <h1>PIXELOR AI &mdash; PRIVACY POLICY</h1>
+        <p><strong>Last Updated:</strong> December 1, 2026<br>
+        <strong>Application Name:</strong> PIXELOR AI<br>
+        <strong>Package Identifier:</strong> <code>com.pixelor.ai</code><br>
+        <strong>Contact Email:</strong> <a href="mailto:simozezo035@gmail.com">simozezo035@gmail.com</a></p>
 
-        <h2>1. Overview & Commitment</h2>
-        <p>PIXELOR AI is engineered from the ground up as a fully private, offline, air-gapped photo retouching tool. We believe that your personal photos should remain yours alone. This application functions entirely on your device without transmitting data over the internet.</p>
+        <h2>1. Introduction &amp; Scope</h2>
+        <p>Welcome to <strong>PIXELOR AI</strong> ("Application", "Service", "we", "us", or "our"). We are committed to upholding transparency, protecting user confidentiality, and adhering strictly to global digital privacy standards, including the European Union General Data Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA), the Personal Information Protection Law (PIPL), and mobile distribution guidelines including the <strong>HUAWEI AppGallery Review Guidelines</strong>.</p>
+        <p>This Privacy Policy outlines how our Application interacts with, processes, and safeguards information when you install, launch, or utilize PIXELOR AI. By accessing or using our Service, you acknowledge and agree to the practices described herein.</p>
 
-        <h2>2. Zero Personal Data Collection</h2>
-        <p>We do not collect, harvest, log, track, or share any personal data whatsoever:</p>
+        <h2>2. Data Processing Architecture (On-Device Neural Operations)</h2>
+        <p>PIXELOR AI is primarily designed around an edge-computed, on-device neural processing framework:</p>
         <ul>
-            <li>No account registration, email, or identity verification required.</li>
-            <li>No telemetry, analytics, cookies, advertising trackers, or device identifiers.</li>
-            <li>No location data, contact list access, or microphone access.</li>
+            <li><strong>Local Photo Manipulation:</strong> Photo retouching, background reconstruction, semantic segmentation, and inpainting processes are executed locally within the runtime environment of your device via embedded neural models (e.g., MI-GAN, Mirage VLM, and optimized native algorithms).</li>
+            <li><strong>Transient Memory Operations:</strong> Image files loaded into the Application are held temporarily in volatile memory (RAM) strictly for the duration necessary to display, render, or execute inpainting operations.</li>
+            <li><strong>Absence of Unauthorized Image Transmission:</strong> Your primary image files and canvas rendering buffers are not covertly transferred to third-party marketing brokers or secondary data accumulators.</li>
         </ul>
 
-        <h2>3. Local On-Device Neural Processing</h2>
-        <p>All photo retouching, object removal, watermark erasure, and background inpainting are performed <strong>100% locally on your device CPU/NPU</strong> using embedded neural network weights (MI-GAN &amp; Mirage VLM). Photos are loaded into volatile device RAM only for the duration of your editing session and are never uploaded to any remote server or cloud infrastructure.</p>
+        <h2>3. Information We May Collect or Process</h2>
+        <p>Depending on application features, version updates, user settings, and optional interactions, the Application may process the following categories of information:</p>
 
-        <h2>4. Network Permissions (Zero Internet Access)</h2>
-        <p>PIXELOR AI does <strong>not</strong> declare or request the <code>android.permission.INTERNET</code> permission in its Android Manifest. The Android OS strictly enforces this sandboxing, making it technically impossible for the application to initiate network connections or leak data.</p>
+        <h3>A. Media and File Access</h3>
+        <p>To permit image selection, photo cleaning, and final export, the Application requests permission to interact with storage media using Android's Photo Picker and the standardized MediaStore API. Access is limited strictly to files directly designated by you during editing workflows.</p>
 
-        <h2>5. Storage & File Access</h2>
-        <p>The application only accesses storage when you explicitly choose to:</p>
+        <h3>B. Technical and Device Telemetry</h3>
+        <p>To identify execution anomalies, optimize hardware-accelerated inferencing, and support application stability across varying operating system versions, limited diagnostic indicators may be accessed locally or provided upon user request:</p>
         <ul>
-            <li><strong>Import a photo:</strong> Via Android's secure Photo Picker or Content Resolver.</li>
-            <li><strong>Save an edited photo:</strong> Using the official Android <code>MediaStore</code> API directly to your public <code>Pictures/PixelorAI</code> directory.</li>
+            <li>Device architectural characteristics (e.g., CPU ABI, OS level, memory allocation margins).</li>
+            <li>In-app debug diagnostic logs (e.g., inference execution latencies, engine state statuses).</li>
+            <li>Crash event reports and execution exception traces.</li>
         </ul>
-        <p>The application does not scan or read any other files on your device.</p>
 
-        <h2>6. Third-Party Services</h2>
-        <p>Version 1.0 contains no third-party SDKs, tracking libraries, or external analytic platforms.</p>
+        <h3>C. User Accounts &amp; Service Profile Data (For Present and Upcoming Releases)</h3>
+        <p>While base editing capabilities may operate without mandatory credential entry, current or upcoming versions of PIXELOR AI may integrate optional or mandatory account registration mechanisms, cloud synchronization, subscription verification, or social features. In such instances, we may collect:</p>
+        <ul>
+            <li>Contact identifiers such as email address, authentication credentials, or OAuth token handles (e.g., via Google Sign-In or HUAWEI ID authentication services).</li>
+            <li>Account settings, subscription tiers, transactional entitlement tokens, and interface preferences.</li>
+            <li>User-submitted communications and feedback directed to our support desks.</li>
+        </ul>
 
-        <h2>7. Changes to This Policy</h2>
-        <p>If changes are made to this policy, the updated version will be posted here with an updated effective date.</p>
+        <h3>D. In-App Commercial Interactions and Advertising</h3>
+        <p>To sustain technical maintenance, free-tier functionality, or premium feature options, future or current revisions may incorporate monetized commercial services:</p>
+        <ul>
+            <li><strong>Advertising Identifiers:</strong> Third-party ad networks (such as HUAWEI Ads / Petal Ads) may process non-sensitive pseudonymous technical parameters, advertising IDs (OAID/GAID), IP addresses, and interaction metrics to serve relevant contextual advertising.</li>
+            <li><strong>In-App Purchases (IAP):</strong> Order fulfillment tokens, digital purchase receipts, and entitlement flags processed securely through official platform billing channels (e.g., HUAWEI IAP). We do not record or retain raw financial credit card parameters.</li>
+        </ul>
 
-        <h2>8. Contact Us</h2>
-        <p>If you have any questions or feedback regarding this Privacy Policy, you may contact the development team at:<br>
-        <strong>Email:</strong> <code>support@pixelor.ai</code></p>
+        <h2>4. Legal Grounds for Processing (GDPR/Compliance Frameworks)</h2>
+        <p>Where processing of personal information occurs, it is executed under recognized lawful grounds:</p>
+        <ul>
+            <li><strong>Contractual Performance:</strong> Fulfilling application features, user requests, and digital purchases.</li>
+            <li><strong>Legitimate Interests:</strong> Debugging crashes, stopping malicious exploitation, optimizing on-device neural inferencing, and maintaining software integrity.</li>
+            <li><strong>Legal Obligations:</strong> Compliance with statutory and regulatory mandates.</li>
+            <li><strong>User Consent:</strong> Where you provide express approval (such as optional marketing opt-ins or voluntary participation in diagnostics feedback).</li>
+        </ul>
+
+        <h2>5. Integration of Third-Party SDKs and Service Providers</h2>
+        <p>To enable platform deployment, app distribution, and core operating dependencies, the Application may interface with third-party software development kits (SDKs) and development toolchains. These may include:</p>
+        <ul>
+            <li><strong>HUAWEI Mobile Services (HMS Core):</strong> Used for application packaging, verification, in-app updates, push notifications, and analytics where applicable.</li>
+            <li><strong>Microsoft ONNX Runtime:</strong> Standardized on-device neural network execution runtime.</li>
+            <li><strong>Android Jetpack &amp; Google Core Libraries:</strong> Android OS runtime dependencies and UI rendering engines.</li>
+        </ul>
+        <p>All integrated SDKs are selected with data protection safeguards in place and are bound by their respective privacy terms and applicable mobile platform regulations.</p>
+
+        <h2>6. Data Retention and Account Deletion Policy</h2>
+        <p>We maintain data retention procedures tailored to data classifications:</p>
+        <ul>
+            <li><strong>Local Application Storage:</strong> Cache data, thumbnail buffers, and internal engine logs stored locally on your device can be wiped at any moment via the application settings menu (<em>Clear Temp Cache</em>) or through your operating system settings.</li>
+            <li><strong>Account and Profile Deletion:</strong> If you establish an account with our service or provide contact data, you possess the right to demand complete deletion of your associated profile and recorded parameters. To initiate an account or data deletion request, send an email to <a href="mailto:simozezo035@gmail.com">simozezo035@gmail.com</a> with the subject line <em>"Data Deletion Request"</em>. Requests are verified and fulfilled within thirty (30) calendar days.</li>
+        </ul>
+
+        <h2>7. Your Rights and Choices</h2>
+        <p>Depending on your geographic jurisdiction, you are entitled to exercise specific data protection rights:</p>
+        <ul>
+            <li><strong>Right of Access:</strong> You may request confirmation of whether your personal information is being processed and obtain a copy.</li>
+            <li><strong>Right to Rectification:</strong> You may request the correction of inaccurate or incomplete personal records.</li>
+            <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> You may request the permanent removal of your personal information from our databases.</li>
+            <li><strong>Right to Restrict or Object:</strong> You can limit or oppose specific processing activities, including targeted marketing.</li>
+            <li><strong>Withdrawal of Consent:</strong> You may revoke any previously granted consent at any time without retroactive penalty.</li>
+        </ul>
+
+        <h2>8. Protection of Children's Privacy</h2>
+        <p>PIXELOR AI is not targeted toward children under the age of 13 (or under the age of 16 in certain European jurisdictions). We do not knowingly solicit or collect personally identifiable information from children. If we become aware that personal information from a minor has been collected without verifiable parental consent, we will take immediate measures to remove such records from our databases.</p>
+
+        <h2>9. Information Security Measures</h2>
+        <p>We utilize industry-standard technical, procedural, and administrative safeguards to protect any processed information against unauthorized access, destruction, loss, or alteration. These precautions include sandboxed local app execution, memory wiping protocols on image drop, secure HTTPS/TLS data transfer endpoints where network interactions occur, and restricted database permissions.</p>
+
+        <h2>10. Modifications to This Privacy Policy</h2>
+        <p>We reserve the right to amend, update, or modify this Privacy Policy at our discretion to reflect technical enhancements, architectural updates, account feature rollouts, third-party vendor adjustments, or legislative changes. Any revisions will be published directly to this page with an updated <em>"Last Updated"</em> effective date. Continued usage of the Application after an amendment constitutes your acknowledgement of the updated terms.</p>
+
+        <h2>11. Contact Information and Inquiries</h2>
+        <p>If you have any questions, regulatory inquiries, feedback, or requests to exercise your data privacy rights, please contact our appointed privacy liaison directly at:</p>
+
+        <div class="contact-box">
+            <strong>Data Privacy Officer / Developer Liaison</strong><br>
+            <strong>Application:</strong> PIXELOR AI<br>
+            <strong>Official Support Email:</strong> <a href="mailto:simozezo035@gmail.com">simozezo035@gmail.com</a><br>
+            <strong>Response SLA:</strong> Inquiries are addressed within 24 to 48 business hours.
+        </div>
 
         <div class="footer">
             &copy; 2026 PIXELOR AI. All rights reserved.
