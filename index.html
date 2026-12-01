@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXELOR AI — Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #0F172A;
+            --surface: #1E293B;
+            --text: #F8FAFC;
+            --muted: #94A3B8;
+            --accent: #4ADE80;
+            --badge: #FDE047;
+            --border: #334155;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--surface);
+            padding: 40px;
+            border-radius: 16px;
+            border: 2px solid var(--border);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        h1, h2, h3 { color: var(--accent); font-family: monospace; }
+        h1 { margin-top: 0; font-size: 28px; }
+        h2 { font-size: 20px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 32px; }
+        .badge {
+            background-color: var(--badge);
+            color: #111;
+            font-weight: 800;
+            font-family: monospace;
+            padding: 4px 10px;
+            border-radius: 6px;
+            display: inline-block;
+            margin-bottom: 16px;
+            font-size: 13px;
+        }
+        p, li { color: var(--text); font-size: 15px; }
+        ul { padding-left: 20px; }
+        code {
+            background: #020617;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #FBBF24;
+            font-family: monospace;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="badge">100% ON-DEVICE &bull; ZERO CLOUD</span>
+        <h1>PIXELOR AI // PRIVACY POLICY</h1>
+        <p><strong>Effective Date:</strong> December 1, 2026</p>
+        <p><strong>Application:</strong> PIXELOR AI (Package: <code>com.pixelor.ai</code>)</p>
+
+        <h2>1. Overview & Commitment</h2>
+        <p>PIXELOR AI is engineered from the ground up as a fully private, offline, air-gapped photo retouching tool. We believe that your personal photos should remain yours alone. This application functions entirely on your device without transmitting data over the internet.</p>
+
+        <h2>2. Zero Personal Data Collection</h2>
+        <p>We do not collect, harvest, log, track, or share any personal data whatsoever:</p>
+        <ul>
+            <li>No account registration, email, or identity verification required.</li>
+            <li>No telemetry, analytics, cookies, advertising trackers, or device identifiers.</li>
+            <li>No location data, contact list access, or microphone access.</li>
+        </ul>
+
+        <h2>3. Local On-Device Neural Processing</h2>
+        <p>All photo retouching, object removal, watermark erasure, and background inpainting are performed <strong>100% locally on your device CPU/NPU</strong> using embedded neural network weights (MI-GAN &amp; Mirage VLM). Photos are loaded into volatile device RAM only for the duration of your editing session and are never uploaded to any remote server or cloud infrastructure.</p>
+
+        <h2>4. Network Permissions (Zero Internet Access)</h2>
+        <p>PIXELOR AI does <strong>not</strong> declare or request the <code>android.permission.INTERNET</code> permission in its Android Manifest. The Android OS strictly enforces this sandboxing, making it technically impossible for the application to initiate network connections or leak data.</p>
+
+        <h2>5. Storage & File Access</h2>
+        <p>The application only accesses storage when you explicitly choose to:</p>
+        <ul>
+            <li><strong>Import a photo:</strong> Via Android's secure Photo Picker or Content Resolver.</li>
+            <li><strong>Save an edited photo:</strong> Using the official Android <code>MediaStore</code> API directly to your public <code>Pictures/PixelorAI</code> directory.</li>
+        </ul>
+        <p>The application does not scan or read any other files on your device.</p>
+
+        <h2>6. Third-Party Services</h2>
+        <p>Version 1.0 contains no third-party SDKs, tracking libraries, or external analytic platforms.</p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>If changes are made to this policy, the updated version will be posted here with an updated effective date.</p>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions or feedback regarding this Privacy Policy, you may contact the development team at:<br>
+        <strong>Email:</strong> <code>support@pixelor.ai</code></p>
+
+        <div class="footer">
+            &copy; 2026 PIXELOR AI. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
